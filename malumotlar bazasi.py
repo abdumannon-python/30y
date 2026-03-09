@@ -1,0 +1,2 @@
+from Amaliyot import *
+salom()
